@@ -1,21 +1,20 @@
-### Hi, I'm Tiffany 👋
+## Hi, I'm Tiffany 👋
 
-Frontend engineer building **Angular** apps that are tested, reusable and pleasant to use.
+Frontend engineer building apps that are tested, reusable and pleasant to use. I design the screens in Figma before I code them.
 
-- 🛠️ **Day to day:** Angular · TypeScript · RxJS · Angular Material · Ionic · Cypress · Storybook
-- 🧳 **TripBalance:** a mobile-first travel budget tracker ([live demo](https://tripbalance-one.vercel.app/login)), currently being refactored to modern Angular (signals, new control flow) with E2E tests
-- 🥗 **Mellow (early stage):** a calm calorie & nutrition tracker, starting from its base component library
-- 📍 Based in New Jersey · 🇧🇷 Brazilian · open to frontend roles in NY/NJ
+- 🛠️ **Day to day:** Angular · TypeScript · RxJS · Ionic · Cypress · Storybook
+- 🌱 **Learning now:** React and Next.js, by building my portfolio
+- 🌐 **Portfolio:** [tiffanyphilippi.com](https://www.tiffanyphilippi.com)
+- 📍 Brazilian, currently living in New Jersey
 
----
-
-#### 📌 Projects
+### 📌 Projects
 
 | Project | What it is | Stack |
-|---|---|---|
-| [**TripBalance**](https://github.com/tiffany-philippi/tripbalance) | Plan trip budgets by category and track expenses in real time | Angular 20 · Ionic · Capacitor · Supabase |
-| [**Mellow**](https://github.com/tiffany-philippi/mellow-manaree) | Calorie & nutrition tracker. No guilt, just balance. *(in progress)* | Angular 20 · Ionic · Supabase |
+| --- | --- | --- |
+| [Portfolio](https://github.com/tiffany-philippi/portfolio) | My personal site, with projects managed in a CMS and an interactive experience timeline ([live](https://www.tiffanyphilippi.com)) | Next.js · React · TypeScript · Tailwind · Sanity · D3 |
+| [TripBalance](https://github.com/tiffany-philippi/tripbalance) | Plan trip budgets by category and track spending in real time. Refactored to modern Angular (standalone components, signals, new control flow) with Cypress E2E tests ([live](https://tripbalance-one.vercel.app/login)) | Angular 20 · Ionic · Capacitor · Supabase |
+| [Mellow](https://github.com/tiffany-philippi/mellow-manaree) | A calm calorie and nutrition tracker. No guilt, just balance. (in design) | Angular 20 · Ionic · Supabase |
 
----
+### 💬 Let's talk
 
-💬 Let's talk: [LinkedIn](https://www.linkedin.com/in/tiffany-o-philippi/)
+[LinkedIn](https://www.linkedin.com/in/tiffany-o-philippi/) · [Portfolio](https://www.tiffanyphilippi.com) · tiffanyphilippi@hotmail.com
